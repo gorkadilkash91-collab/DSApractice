@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1346-check-if-n-and-its-double-exist](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1436-destination-city](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1436-destination-city) |
+| [1472-design-browser-history](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1472-design-browser-history) |
 | [1534-count-good-triplets](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1534-count-good-triplets) |
 | [1672-richest-customer-wealth](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1748-sum-of-unique-elements) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0234-palindrome-linked-list) |
+| [1472-design-browser-history](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1472-design-browser-history) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1472-design-browser-history](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1472-design-browser-history) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Database
 |  |
@@ -352,4 +355,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0023-merge-k-sorted-lists) |
+## Design
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1472-design-browser-history) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1472-design-browser-history) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
