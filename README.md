@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0415-add-strings) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0779-k-th-symbol-in-grammar](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0779-k-th-symbol-in-grammar) |
 | [0976-largest-perimeter-triangle](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0989-add-to-array-form-of-integer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0268-missing-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0779-k-th-symbol-in-grammar) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0326-power-of-three) |
+| [0779-k-th-symbol-in-grammar](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0779-k-th-symbol-in-grammar) |
 | [3483-unique-3-digit-even-numbers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3483-unique-3-digit-even-numbers) |
 ## Counting Sort
 |  |
