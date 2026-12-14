@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1534-count-good-triplets](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1534-count-good-triplets) |
 | [1672-richest-customer-wealth](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1748-sum-of-unique-elements) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2733-neither-minimum-nor-maximum](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/2733-neither-minimum-nor-maximum) |
 | [2951-find-the-peaks](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/2951-find-the-peaks) |
 | [3483-unique-3-digit-even-numbers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3483-unique-3-digit-even-numbers) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2235-add-two-integers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/2469-convert-the-temperature) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0326-power-of-three) |
 | [0779-k-th-symbol-in-grammar](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0779-k-th-symbol-in-grammar) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3483-unique-3-digit-even-numbers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3483-unique-3-digit-even-numbers) |
 ## Counting Sort
 |  |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0415-add-strings) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3498-reverse-degree-of-a-string) |
 ## Dynamic Programming
 |  |
@@ -402,4 +406,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0606-construct-string-from-binary-tree](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0606-construct-string-from-binary-tree) |
+## Queue
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
