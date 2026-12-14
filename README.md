@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0415-add-strings) |
 | [0520-detect-capital](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0520-detect-capital) |
+| [0606-construct-string-from-binary-tree](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0606-construct-string-from-binary-tree) |
 | [0709-to-lower-case](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1108-defanging-an-ip-address) |
 | [1436-destination-city](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1436-destination-city) |
@@ -389,4 +390,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0051-n-queens) |
+## Tree
+|  |
+| ------- |
+| [0606-construct-string-from-binary-tree](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0606-construct-string-from-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0606-construct-string-from-binary-tree](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0606-construct-string-from-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0606-construct-string-from-binary-tree](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0606-construct-string-from-binary-tree) |
 <!---LeetCode Topics End-->
