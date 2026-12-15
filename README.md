@@ -300,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0014-longest-common-prefix) |
+| [0386-lexicographical-numbers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0386-lexicographical-numbers) |
 ## Quicksort
 |  |
 | ------- |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0386-lexicographical-numbers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0386-lexicographical-numbers) |
 | [0606-construct-string-from-binary-tree](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0606-construct-string-from-binary-tree) |
 ## Binary Tree
 |  |
