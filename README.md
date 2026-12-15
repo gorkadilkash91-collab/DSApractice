@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0560-subarray-sum-equals-k) |
+| [0561-array-partition](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0896-monotonic-array](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0896-monotonic-array) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0268-missing-number) |
+| [0561-array-partition](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0905-sort-array-by-parity) |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0409-longest-palindrome) |
+| [0561-array-partition](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0976-largest-perimeter-triangle) |
 ## Backtracking
 |  |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
