@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0268-missing-number) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0058-length-of-last-word) |
+| [0171-excel-sheet-column-number](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0242-valid-anagram) |
 | [0273-integer-to-english-words](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0273-integer-to-english-words) |
 | [0409-longest-palindrome](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0409-longest-palindrome) |
