@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2235-add-two-integers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/2469-convert-the-temperature) |
+| [3307-find-the-k-th-character-in-string-game-ii](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3870-count-commas-in-range) |
 ## Sorting
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0268-missing-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0779-k-th-symbol-in-grammar) |
+| [3307-find-the-k-th-character-in-string-game-ii](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0326-power-of-three) |
 | [0779-k-th-symbol-in-grammar](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/0779-k-th-symbol-in-grammar) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3307-find-the-k-th-character-in-string-game-ii](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/gorkadilkash91-collab/DSApractice/tree/master/3483-unique-3-digit-even-numbers) |
 ## Counting Sort
 |  |
